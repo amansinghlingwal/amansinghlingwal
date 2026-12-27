@@ -74,7 +74,7 @@ If a live app is slow to open, its server was asleep. Give it up to a minute.
 <table align="left"><tr><td width="410" height="257" valign="top">
 <b><a href="https://github.com/PIYUSHYUZTA/Interview-Ai">Interview AI</a></b><br>
 A mock interviewer you talk to out loud. It builds its questions from your résumé and ends with a report on what to improve.<br><br>
-A teammate made the first version. <a href="https://github.com/PIYUSHYUZTA/Interview-Ai/commits?author=amansinghlingwal">All 20 commits since then</a> are mine: I redesigned all five pages, got the camera checks working, and added one that spots a phone.<br><br>
+A teammate made the first version. <a href="https://github.com/PIYUSHYUZTA/Interview-Ai/commits?author=amansinghlingwal">The next 20 commits</a> are mine: I redesigned all five pages, got the camera checks working, and added one that spots a phone.<br><br>
 <sub>TypeScript, Python, React, Three.js, MediaPipe</sub>
 </td></tr></table>
 <br clear="all">
