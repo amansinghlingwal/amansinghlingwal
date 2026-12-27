@@ -66,6 +66,19 @@ A card game about surviving 30 days on ₹5,000, balanced with bots that play 20
 
 If a live app is slow to open, its server was asleep. Give it up to a minute.
 
+### Team project
+
+<table align="left"><tr><td width="410" valign="top">
+<a href="https://github.com/PIYUSHYUZTA/Interview-Ai"><img src="assets/interview-ai.jpg" width="382" alt="Interview AI: the line An interviewer that listens, beside a 3D interviewer"></a>
+</td></tr></table>
+<table align="left"><tr><td width="410" height="257" valign="top">
+<b><a href="https://github.com/PIYUSHYUZTA/Interview-Ai">Interview AI</a></b><br>
+A mock interviewer you talk to out loud. It builds its questions from your résumé and ends with a report on what to improve.<br><br>
+A teammate made the first version. <a href="https://github.com/PIYUSHYUZTA/Interview-Ai/commits?author=amansinghlingwal">All 20 commits since then</a> are mine: I redesigned all five pages, got the camera checks working, and added one that spots a phone.<br><br>
+<sub>TypeScript, Python, React, Three.js, MediaPipe</sub>
+</td></tr></table>
+<br clear="all">
+
 ## Say hi
 
 Hiring interns, or building something in AI or security? I'd like to hear about it. Write to me in [a GitHub issue](https://github.com/amansinghlingwal/amansinghlingwal/issues/new?title=Hi%20Aman). Found a bug in one of the projects? The same link works.
