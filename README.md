@@ -5,4 +5,4 @@ Hi, I'm Aman. I build web apps in Python and JavaScript, mostly about everyday l
 - [gullypark-nagpur](https://github.com/amansinghlingwal/gullypark-nagpur) shows free parking in Nagpur's side lanes without sensors or cameras. A warden with a phone recounts each lane, and drivers scan a printed QR board.
 - [burnbox](https://github.com/amansinghlingwal/burnbox) shares a secret by link. Your browser encrypts it before upload. The key sits after the `#` in the link, and browsers never send that part to a server.
 
-The last three have automated tests, and each README says how to run them.
+All four have automated tests, and each README says how to run them.
