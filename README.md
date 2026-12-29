@@ -2,7 +2,7 @@
 
 **AI and cybersecurity · Python and JavaScript · open to internships**
 
-I build whole apps, from the server to the tests. One of them encrypts files so that its own server can't read them. Another throws out prices that an AI model made up. The other two are live, so you can try them before you read any code.
+I build whole apps, from the server to the tests. One of them encrypts files so that its own server can't read them. Another throws out prices that an AI model made up. Three are live, so you can try them before you read any code.
 
 ## Tech stack
 
@@ -39,7 +39,7 @@ I build whole apps, from the server to the tests. One of them encrypts files so 
 
 <table align="left"><tr><td width="410" valign="top">
 <a href="https://github.com/amansinghlingwal/burnbox"><img src="assets/burnbox.jpg" width="382" alt="burnbox: an eye made of cipher text beside a list of everything the server stores"></a><br>
-<b><a href="https://github.com/amansinghlingwal/burnbox">burnbox</a></b><br>
+<b><a href="https://github.com/amansinghlingwal/burnbox">burnbox</a></b> · <a href="https://burnbox-5e81c0.dockhold.app">Try it live</a><br>
 Shares a secret text or file by link, encrypted in your browser so the server can't read it.<br>
 <img src="https://github.com/amansinghlingwal/burnbox/actions/workflows/tests.yml/badge.svg" alt="Test status" align="right"><sub>Web Crypto, FastAPI, Docker</sub>
 </td></tr></table>
