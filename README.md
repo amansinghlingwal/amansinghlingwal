@@ -81,4 +81,4 @@ A teammate made the first version. <a href="https://github.com/PIYUSHYUZTA/Inter
 
 ## Say hi
 
-Hiring interns, or building something in AI or security? I'd like to hear about it. Write to me in [a GitHub issue](https://github.com/amansinghlingwal/amansinghlingwal/issues/new?title=Hi%20Aman). Found a bug in one of the projects? The same link works.
+Hiring interns, or building something in AI or security? I'd like to hear about it. Write to me on [LinkedIn](https://www.linkedin.com/in/aman-singh-lingwal-029b09419) or in [a GitHub issue](https://github.com/amansinghlingwal/amansinghlingwal/issues/new?title=Hi%20Aman). Found a bug in one of the projects? Use the issue link for that.
